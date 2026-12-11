@@ -1,4 +1,4 @@
-# 👋 Hello World! I'm Lesedi
+# 👋 Hello World! I'm Lesedi Magongoa
 
 ### Aspiring Software Developer | Python | Machine Learning | Data Analytics
 
