@@ -25,7 +25,7 @@ My experience includes individual and group projects involving Python programmin
 
 | Category | Technologies |
 |---|---|
-| Programming | Python, JavaScript |
+| Programming | Python,Java, JavaScript |
 | Web Development | HTML, CSS |
 | Machine Learning | Scikit-learn, Pandas, NumPy |
 | Computer Vision | OpenCV, YuNet, SFace |
