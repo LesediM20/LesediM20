@@ -1,6 +1,6 @@
 # 👋 Hello World! I'm Lesedi Magongoa
 
-### Aspiring Software Developer | Python | Machine Learning | Data Analytics
+### Aspiring Software Developer | Python • Java | Machine Learning | Data Analytics
 
 📍 South Africa
 
