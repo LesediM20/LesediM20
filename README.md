@@ -250,9 +250,9 @@ My workplace learning experience involved practical exposure to:
 
 ## 🤝 Let's Connect
 
-- 💻 GitHub: [@LesediM20](https://github.com/LesediM20)
-- 🔗 LinkedIn: `[www.linkedin.com/in/lesedi-magongoa-67a310377]`
-- 📧 Email: `magongoalesedi016@gmail.com]`
+- 💻 GitHub: @LesediM20](https://github.com/LesediM20)
+- 🔗 LinkedIn: www.linkedin.com/in/lesedi-magongoa-67a310377
+- 📧 Email: magongoalesedi016@gmail.com
 
 ---
 
