@@ -1,62 +1,94 @@
-# 👋 Hello World! I'm Lesedi Magongoa
 
-### Aspiring Software Developer | Python • Java | Machine Learning | Data Analytics
+### 🛡️ SecureVision – Intrusion Detection System
 
-📍 South Africa,Gauteng
+**Model choices:**
+- **YuNet** for lightweight face detection (fast enough for real-time webcam inference).
+- **SFace** for face embeddings and similarity matching against registered owners.
+- Thresholds tuned for `[edit: describe, e.g. a low false-alarm rate on registered owners while still catching unknowns]`.
 
-I am passionate about technology, software development, machine learning and data analytics. I enjoy working with data, building intelligent applications and developing solutions to practical problems.
+**Metrics:**
 
-My experience includes individual and group projects involving Python programming, machine learning, computer vision, data cleaning, data visualisation and interactive dashboards.
-
----
-
-## 👩‍💻 About Me
-
-- 💻 Interested in software development and intelligent applications.
-- 🤖 Experience working on machine learning projects using Python.
-- 📊 Interested in extracting insights from data and communicating them through dashboards.
-- 🔐 Developed a Smart Intrusion Detection System using computer vision.
-- 🤝 Participated in collaborative software development projects.
-- 📚 Continuously learning and expanding my technical skills.
-
----
-
-## ⚡ Technical Skills
-
-| Category | Technologies |
+| Metric | Value |
 |---|---|
-| Programming | Python,Java, JavaScript |
-| Web Development | HTML, CSS |
-| Machine Learning | Scikit-learn, Pandas, NumPy |
-| Computer Vision | OpenCV, YuNet, SFace |
-| Data Analytics | Python, Excel |
-| Data Visualisation | Tableau, Streamlit |
-| Databases | SQL, SQLite |
-| Development Tools | Git, GitHub, Jupyter Notebook |
+| Owner recognition accuracy | `[edit: value]` |
+| Unknown-person detection recall | `[edit: value]` |
+| False-alarm rate | `[edit: value]` |
+| Inference latency (per frame) | `[edit: value]` |
 
----
-
-## 🚀 Featured Projects
-
-### 🔐 1. SecureVision – Smart Intrusion Detection System
-
-A webcam-based smart intrusion detection application designed to recognise an authorised owner and detect unknown individuals.
-
-**Key features:**
-- Face detection and recognition.
-- Owner registration and recognition.
-- Unknown-person detection.
-- Intrusion monitoring and alarm notifications.
-- Evidence management.
-- Web-based dashboard.
-
-**Technologies:** Python, OpenCV, YuNet, SFace, FastAPI, HTML, CSS, JavaScript.
+**Technologies:** Python, OpenCV, YuNet, SFace, FastAPI, HTML, CSS, JavaScript
 
 🔗 [View SecureVision on GitHub](https://github.com/LesediM20/SecureVision-Intrusion-System)
 
-### 🚕 2. NYC Taxi Trip Duration Prediction
+---
 
-A machine learning project focused on predicting taxi trip duration.
+### 🛡️ SecureVision – Anti-Spoofing Extension *(in progress)*
+
+Extending SecureVision with **liveness detection** so the system rejects photo, screen, and replay attacks instead of accepting any face that matches.
+
+**Work involved:**
+- Building a spoof vs. live face classifier on cropped face regions.
+- Evaluating under attack conditions (printed photo, phone screen, video replay).
+- Integrating the liveness gate into the existing recognition pipeline.
+
+**Technologies:** Python, OpenCV, PyTorch, FastAPI
+
+---
+
+### 🌡️ Thermal Fuel Tank Fill-Level Measurement *(in progress)*
+
+A non-intrusive measurement system that estimates fuel tank fill level from **thermal camera imagery**, for industrial and fuel-management environments where invasive sensors are impractical or hazardous.
+
+**Pipeline:**
+
+**Work involved:**
+- Dataset collection and annotation (detection boxes, liquid masks, shadow/reflection regions, reference fill readings).
+- Object detection for tank localisation.
+- Semantic segmentation for the liquid-vapor interface.
+- Interference model for thermal shadows and reflections.
+- Calibration against existing reference measurement.
+- Edge deployment and benchmarking.
+
+**Technologies:** Python, PyTorch, OpenCV, ONNX / TensorRT, edge hardware
+
+---
+
+## 🚀 MLOps & Deployment
+
+> Taking models from "it works on my machine" to "it runs reliably where it matters" — packaging, optimisation, monitoring, and observability.
+
+### 📦 Edge Deployment Package *(in progress)*
+
+Packaging a vision model for constrained edge hardware.
+
+**Work involved:**
+- Model export and optimisation (ONNX / TensorRT, quantization).
+- Containerised inference service.
+- Benchmark report: latency, memory, throughput on target hardware.
+
+**Technologies:** ONNX, TensorRT, Docker, Python
+
+---
+
+### 📡 Drift Monitoring Pipeline – SecureVision *(planned)*
+
+Adding operational monitoring to SecureVision so model health is observable over time.
+
+**Work involved:**
+- Inference logging (predictions, confidence scores, timestamps).
+- Embedding-distribution shift tracking for new faces.
+- Drift alerts and a simple monitoring view.
+
+**Technologies:** Python, FastAPI, monitoring dashboard
+
+---
+
+## 📊 Classical Machine Learning
+
+> Fundamentals done properly: data cleaning, feature engineering, model evaluation, and reasoning about results — including privacy and compliance constraints.
+
+### 🚕 NYC Taxi Trip Duration Prediction
+
+A regression project focused on predicting taxi trip duration.
 
 **Work involved:**
 - Data cleaning and preprocessing.
@@ -65,9 +97,11 @@ A machine learning project focused on predicting taxi trip duration.
 - Linear regression.
 - Residual analysis and model evaluation.
 
-**Technologies:** Python, Pandas, Scikit-learn, Jupyter Notebook.
+**Technologies:** Python, Pandas, Scikit-learn, Jupyter Notebook
 
-### ✈️ 3. Flight Delay Prediction
+---
+
+### ✈️ Flight Delay Prediction
 
 A classification project exploring the prediction of flight arrival delays.
 
@@ -77,42 +111,57 @@ A classification project exploring the prediction of flight arrival delays.
 - K-Nearest Neighbours classification.
 - Model evaluation using classification metrics.
 
-**Technologies:** Python, Pandas, Scikit-learn.
+**Technologies:** Python, Pandas, Scikit-learn
 
-### 🏦 4. Loan Default Prediction
+---
 
-A machine learning project exploring loan default prediction.
+### 🏦 Loan Default Prediction (POPIA-aware)
+
+A classification project exploring loan default prediction, with explicit attention to data privacy and South African POPIA requirements.
 
 **Work involved:**
 - Dataset exploration.
 - Target variable analysis.
 - Hypothesis development.
-- Data privacy considerations, including POPIA.
+- Data privacy considerations, including POPIA: `[edit: describe how you handled sensitive attributes and lawful processing]`.
 
-**Technologies:** Python, Pandas, Machine Learning.
+**Technologies:** Python, Pandas, Machine Learning
 
-### 📊 5. Tableau Dashboard Case Studies
+---
 
-A collection of data visualisation and business intelligence case studies.
+## 📈 Data Visualization & Business Intelligence
 
-Topics included:
+> Turning analysis into decisions — dashboards and case studies built around a business question, not just charts.
+
+### 📊 Tableau Dashboard Case Studies
+
+A collection of data visualisation and business intelligence case studies:
+
 - Video game console industry analysis.
 - Brazil tourism analysis.
 - Starbucks sales and location analysis.
 - ABC vs XYZ acquisition analysis.
 - Rest-Well Hotels survey analysis.
 
-**Technologies:** Tableau, Excel, Data Visualisation.
+**Technologies:** Tableau, Excel, Data Visualisation
 
-### 📈 6. Streamlit Dashboard Development
+---
+
+### 📈 Streamlit Dashboard Development
 
 Exploratory data analysis and interactive dashboard development, including the presentation of insights through dashboards and executive summaries.
 
-**Technologies:** Python, Pandas, Streamlit.
+**Technologies:** Python, Pandas, Streamlit
 
-### 🚚 7. SmartFlow-TMS – Group Project
+---
+
+## 🛠️ Systems & Full-Stack
+
+### 🚚 SmartFlow-TMS – Group Project
 
 A collaborative transport management system project.
+
+**My role:** `[edit: describe — modules built, design decisions owned, technologies used]`
 
 🔗 [View the original SmartFlow-TMS repository](https://github.com/l-moukangwe/SmartFlow-TMS)
 
@@ -120,10 +169,11 @@ A collaborative transport management system project.
 
 ## 🧠 Areas of Interest
 
-- Software Engineering
-- Machine Learning
-- Artificial Intelligence
 - Computer Vision
+- Machine Learning & Deep Learning
+- MLOps & Deployed ML Systems
+- Industrial AI (inspection, measurement, monitoring)
+- Software Engineering
 - Data Analytics
 - Business Intelligence
 - Web Application Development
@@ -156,6 +206,8 @@ My workplace learning experience involved practical exposure to:
 ## 🤝 Let's Connect
 
 - 💻 GitHub: [@LesediM20](https://github.com/LesediM20)
+- 🔗 LinkedIn: `[edit: add link if you have one]`
+- 📧 Email: `[edit: add email if you want it public]`
 
 ---
 
