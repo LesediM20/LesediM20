@@ -2,7 +2,7 @@
 
 ### Aspiring Software Developer | Python • Java | Machine Learning | Data Analytics
 
-📍 South Africa
+📍 South Africa,Gauteng
 
 I am passionate about technology, software development, machine learning and data analytics. I enjoy working with data, building intelligent applications and developing solutions to practical problems.
 
