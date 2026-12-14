@@ -4,7 +4,7 @@
 
 📍 South Africa, Gauteng
 
-I build **computer vision and machine learning systems** that measure, detect, and monitor in real environments — from security to industrial inspection. My focus is on turning models into working systems: detection, recognition, segmentation, anomaly detection, deployment, and the operational layer that keeps them reliable.
+I build **computer vision and machine learning systems** that measure, detect, and monitor in real environments - from security to industrial inspection. My focus is on turning models into working systems: detection, recognition, segmentation, anomaly detection, deployment, and the operational layer that keeps them reliable.
 
 My experience includes individual and group projects involving Python programming, machine learning, computer vision, data cleaning, data visualisation and interactive dashboards.
 
