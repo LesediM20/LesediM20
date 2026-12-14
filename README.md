@@ -1,3 +1,48 @@
+# 👋 Hello World! I'm Lesedi Magongoa
+
+### Computer Vision & Machine Learning Engineer (in progress) | Python • Java | Deep Learning | Data Analytics
+
+📍 South Africa, Gauteng
+
+I build **computer vision and machine learning systems** that measure, detect, and monitor in real environments — from security to industrial inspection. My focus is on turning models into working systems: detection, recognition, segmentation, anomaly detection, deployment, and the operational layer that keeps them reliable.
+
+My experience includes individual and group projects involving Python programming, machine learning, computer vision, data cleaning, data visualisation and interactive dashboards.
+
+---
+
+## 👩‍💻 About Me
+
+- 🖼️ Building **computer vision systems** that run in the real world — not just notebooks.
+- 🤖 Experience working on machine learning projects using Python.
+- 📊 Interested in extracting insights from data and communicating them through dashboards.
+- 🔐 Developed a **Smart Intrusion Detection System** using computer vision, with real-time detection, recognition, and alarm pipelines.
+- 🤝 Participated in collaborative software development projects.
+- 📚 Continuously learning and expanding my technical skills toward **MLOps and deployed ML systems**.
+
+---
+
+## ⚡ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, Java, JavaScript |
+| Web Development | HTML, CSS, FastAPI |
+| Machine Learning | Scikit-learn, Pandas, NumPy |
+| Deep Learning | PyTorch, CNNs, transfer learning |
+| Computer Vision | OpenCV, YuNet, SFace, object detection, segmentation |
+| MLOps / Deployment | ONNX, TensorRT, Docker, model monitoring |
+| Data Analytics | Python, Excel |
+| Data Visualisation | Tableau, Streamlit |
+| Databases | SQL, SQLite |
+| Development Tools | Git, GitHub, Jupyter Notebook |
+
+---
+
+## 🖼️ Computer Vision & Deep Learning
+
+> Vision systems that run in the real world — not just notebooks. Detection, recognition, segmentation, and anomaly detection, packaged into usable applications.
+
+
 
 ### 🛡️ SecureVision – Intrusion Detection System
 
